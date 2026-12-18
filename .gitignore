@@ -1,0 +1,8 @@
+# Files Git should NOT upload to GitHub
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vercel
+.DS_Store
